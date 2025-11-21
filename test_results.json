@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-11-20T01:03:12.283414",
+  "summary": {
+    "total": 5,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 1
+  },
+  "results": {
+    "feature_engineering": {
+      "status": "SUCCESS",
+      "train_shape": [
+        7618,
+        71
+      ],
+      "test_shape": [
+        292,
+        71
+      ],
+      "num_features": 71,
+      "null_values": 0
+    },
+    "prophet_trends": {
+      "status": "SUCCESS",
+      "teams_predicted": 5,
+      "teams_failed": 0
+    },
+    "attention_points": {
+      "status": "SUCCESS",
+      "teams_analyzed": 5,
+      "total_points": 22,
+      "critical": 0,
+      "high": 1,
+      "medium": 21
+    },
+    "drift_detection": {
+      "status": "SUCCESS",
+      "drift_detected": true,
+      "drift_score": 0.23297060441333434,
+      "features_with_drift": 1
+    },
+    "alerts_genai": {
+      "status": "SKIPPED",
+      "reason": "OpenAI not configured"
+    }
+  }
+}

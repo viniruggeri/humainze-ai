@@ -1,0 +1,65 @@
+[tool.poetry]
+name = "humanize-ia"
+version = "1.0.0"
+description = "Módulo de IA do Projeto Humanize - Previsões, Anomalias e Alertas Inteligentes"
+authors = ["Humanize Team"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+httpx = "^0.26.0"
+tenacity = "^8.2.3"
+sqlmodel = "^0.0.14"
+loguru = "^0.7.2"
+structlog = "^24.1.0"
+opentelemetry-api = "^1.22.0"
+opentelemetry-sdk = "^1.22.0"
+opentelemetry-exporter-otlp = "^1.22.0"
+opentelemetry-instrumentation-fastapi = "^0.43b0"
+opentelemetry-instrumentation-httpx = "^0.43b0"
+opentelemetry-instrumentation-logging = "^0.43b0"
+prophet = "^1.1.5"
+scikit-learn = "^1.4.0"
+numpy = "^1.26.3"
+pandas = "^2.1.4"
+openai = "^1.10.0"
+pydantic = "^2.5.3"
+pydantic-settings = "^2.1.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+mlflow = "^2.10.0"
+faker = "^38.2.0"
+shap = "^0.44.0"
+pandera = "^0.18.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.4"
+pytest-asyncio = "^0.23.3"
+black = "^24.1.1"
+ruff = "^0.1.14"
+mypy = "^1.8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[virtualenvs]
+in-project = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
