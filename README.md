@@ -68,7 +68,7 @@ pyproject.toml      # Poetry dependencies
 
 ```powershell
 # Clone o repositório
-cd c:\Users\rugge_p2gkz2r\Desktop\humainze\IA
+git clone https://github.com/viniruggeri/humainze-ai.git
 
 # Instale dependências via Poetry
 poetry install

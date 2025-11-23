@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "RS256"  # RSA algorithm
     
     # IA Service Token for Java communication
-    ia_token: str = Field(default="eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJodW1haW56ZS1kYXNoIiwiYXVkIjpbImh1bWFpbnplLWNsaWVudHMiXSwic3ViIjoiSUEiLCJpYXQiOjE3NjM3NTYwODUsImV4cCI6MTc2Mzc2MzI4NSwidGVhbUlkIjoyLCJ0ZWFtVGFnIjoiSUEiLCJyb2xlcyI6WyJST0xFX0lBIl19.NiOpKqfLFB66kxmcyJ65mrN3_We9K3ZwmmwXUM_dw2iLIjgn6WepdMHWzs4Qnm0TfTnHk_gox5EZlzBbT-iclw")  # Bearer token for IA -> Java requests
+    ia_token: str = Field(default="eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJodW1haW56ZS1kYXNoIiwiYXVkIjpbImh1bWFpbnplLWNsaWVudHMiXSwic3ViIjoiSUEiLCJpYXQiOjE3NjM3NjgwOTYsImV4cCI6MTc2Mzc3NTI5NiwidGVhbUlkIjoyLCJ0ZWFtVGFnIjoiSUEiLCJyb2xlcyI6WyJST0xFX0lBIl19.QCUd_aMOI4JIQUrOmqB39YnYcJYGDfK-Xk6XUMK2cl2t_ATFVAPKGo_oKZNh-vGvR1bUABZ02egonupWHmx3pw")  # Bearer token for IA -> Java requests
     ia_team_tag: str = Field(default="IA")  # Team tag for IA service
 
     # Database
@@ -44,7 +44,7 @@ class Settings(BaseSettings):
     java_base_url: str = "http://localhost:8081"
 
     # OpenTelemetry
-    otel_enabled: bool = False
+    otel_enabled: bool = True
     otel_endpoint: str = "http://localhost:8081/v1/traces"
     otel_service_name: str = "humanize-ia"
     otel_export_timeout: int = 30000
